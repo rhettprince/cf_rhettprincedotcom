@@ -1,0 +1,46 @@
+/* Shared styles for RhettPrince.com */
+:root {
+  color-scheme: light;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f5f7fa;
+  color: #172536;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 2rem 1.25rem;
+  background: #f5f7fa;
+  color: #172536;
+}
+main {
+  max-width: 900px;
+  margin: 0 auto;
+}
+header { text-align: center; }
+h1 { margin-top: 0; }
+.intro { text-align: center; line-height: 1.6; }
+.business-card {
+  display: block;
+  width: min(100%, 540px);
+  height: auto;
+  margin: 1.5rem auto;
+}
+.timestamp {
+  text-align: right;
+  font-weight: normal;
+  margin-top: 2rem;
+}
+hr {
+  border: 0;
+  border-top: 1px solid #8794a3;
+  margin: 1rem 0;
+}
+footer { text-align: left; }
+.bottom-link { margin-top: 1rem; }
+a { color: #145da0; }
+a:focus-visible { outline: 3px solid #e09b26; outline-offset: 3px; }
+.spacer { margin: 0.8rem 0; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; }
+}

@@ -1,0 +1,40 @@
+prompt simply adjust  002
+prompt:
+create a web page  index.html that uses javascript and .css file to make a page for 
+www.rhettprince.com 
+make it a business card page with 
+Hello,  welcome to RhettPrince.com 
+rhettprince.com should be the text of a link: https://www.rhettprince.com 
+
+text in the area should be:
+I am a Software Engineer interested in  AI, Stock trading, and church
+here you will find pages for each coming soon 
+
+use an images folder to hold a representation of a  3 in by 2.5 in business card   300 dpi 
+with my Name: rhett Prince 
+my  email: rhett@rhettprince.com 
+and 
+my  iMessage  number404-217-5877
+
+
+you should create this image file  as a .png file named bc.png and put it in the images folder and link it as appropriate. 
+ file 
+center this information  above 
+
+next,
+right justify a time stamp  that updates with java script make it a  h6 heading so that navigating with h in my screen reader can navigate directly to this time  area
+next, 
+make a horizontal rule 
+and below it  give a left justified  copyright notice "&copy 2026-2027 Prince Informatics"
+add a link at the bottom to  www.rhettprince.com/dark.html make the text of the link "Dark" 
+and 
+make the title of the page  Welcome to the home page of Rhett Prince 
+next,
+make a html page named dark.html with title rcpx dark
+use styles as above 
+make a h1 that says  "links to various categories
+leave some space  with paragraph  tags  say about 10 or so after the nineth one make an anchor tag  with a link to www.rhettprince.com titled back to rhett Prince 
+right justify a time stamp  that updates with java script make it a  h6 heading so that navigating with h in my screen reader can navigate directly to this time  area
+make the same horizontal rule  with same copywright notice as above
+package these files in a .zip file named simply_adjust_002.zip with index.html at the top of the tree 
+done
