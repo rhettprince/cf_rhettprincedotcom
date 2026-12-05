@@ -5,10 +5,17 @@
 
   function updateTimestamp() {
     const now = new Date();
-    timestamp.textContent = "Current time: " + now.toLocaleString(undefined, {
-      year: "numeric", month: "long", day: "numeric",
-      hour: "numeric", minute: "2-digit", second: "2-digit"
+    const timePart = now.toLocaleTimeString(undefined, {
+      hour: "numeric",
+      minute: "2-digit"
     });
+    const datePart = now.toLocaleDateString(undefined, {
+      month: "long",
+      day: "numeric",
+      year: "numeric"
+    });
+
+    timestamp.textContent = "Current time: " + timePart + " " + datePart;
   }
 
   updateTimestamp();
